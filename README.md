@@ -13,7 +13,3 @@ Développeur Full-Stack (CDA) passionné par l'architecture logicielle, la cyber
 | **DevOps** | ![Docker](https://img.shields.io/badge/-Docker-0db7ed?style=flat&logo=docker) ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326ce5?style=flat&logo=kubernetes) |
 
 ---
-
-### Langages et Frameworks les plus utilisés (%)
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohasni&layout=compact&theme=radical&hide_border=true&include_all_commits=true" alt="Pourcentage des langages et frameworks" width="350" />
