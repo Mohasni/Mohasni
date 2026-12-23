@@ -11,6 +11,7 @@ Concepteur Développeur d'Applications (titre RNCP niveau 6), aujourd'hui en lic
 | Projet | En bref | Stack |
 | :--- | :--- | :--- |
 | **[Agence IA multi-agents](https://github.com/Mohasni/agence-ia-multi-agents)** | Une agence web simulée par 28 agents IA autonomes, déployée sur un serveur cloud ARM. Configuration des agents en GitOps, pipeline de veille déterministe testé, audit de la consommation, puis refonte de l'architecture à partir des mesures. | Python, Bash, Linux, Oracle Cloud, n8n, LLM |
+| **[MacroFit](https://github.com/Mohasni/macrofit)** | Suivi nutritionnel pour sportifs et coachs : cibles calculées, journal avec scan de code-barres, graphiques, suivi à distance. En développement ; vitrine avec conception, architecture et extraits de code. | Java 21, Spring Boot 4, React 19, TypeScript, PostgreSQL, Keycloak, Testcontainers, Playwright |
 | **[Émargement](https://github.com/Mohasni/Emargement)** | Solution de gestion et d'émargement numérique pour centres de formation : planning, présences, absences et justificatifs. Projet du titre CDA, documenté module par module. | Java 17, Spring Boot, Spring Security, React 19, PostgreSQL, Keycloak |
 
 ---
