@@ -15,7 +15,7 @@ Concepteur Développeur d'Applications (titre RNCP niveau 6), aujourd'hui en lic
 | **[Agence IA multi-agents (v1)](https://github.com/Mohasni/agence-ia-multi-agents)** | La première version : 28 agents IA sur un serveur cloud ARM, configurés en GitOps. L'audit de leur consommation et de leurs erreurs a conduit à la v2. | Python, Bash, Oracle Cloud, n8n, SQLite |
 | **[Émargement](https://github.com/Mohasni/Emargement)** | Solution de gestion et d'émargement numérique pour centres de formation : planning, présences, absences et justificatifs. Projet du titre CDA, documenté module par module. | Java 17, Spring Boot, Spring Security, React 19, PostgreSQL, Keycloak |
 
-**Projets d'apprentissage :** [TP DevOps](https://github.com/Mohasni/devops-tp) (Jenkins, Docker, Kubernetes) · [Football Manager](https://github.com/Mohasni/footballManager) (Spring Boot, React) · [Grand Line Archive](https://github.com/Mohasni/grandLineArchive) (API Spring Boot) · [PokeTeam](https://github.com/Mohasni/PokeTeam) (React)
+**Côté DevOps :** [TP Jenkins, Docker et Kubernetes](https://github.com/Mohasni/devops-tp), un pipeline CI/CD complet autour d'une petite application Node.js.
 
 ---
 
