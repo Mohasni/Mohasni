@@ -4,6 +4,8 @@ Concepteur Développeur d'Applications (titre RNCP niveau 6), aujourd'hui en lic
 
 **Objectif :** une école d'ingénieurs en alternance, spécialité Cloud et DevOps.
 
+**Basé à Lille** · [Me contacter sur LinkedIn](https://www.linkedin.com/in/mohamed-hasni-401935422/)
+
 ---
 
 ### Projets phares
