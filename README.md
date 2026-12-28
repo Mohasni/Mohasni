@@ -13,7 +13,7 @@ Concepteur Développeur d'Applications (titre RNCP niveau 6), aujourd'hui en lic
 | Projet | En bref | Stack |
 | :--- | :--- | :--- |
 | **[Agence IA v2](https://github.com/Mohasni/agence-ia-v2)** | Un agent principal, 11 savoir-faire et un relecteur indépendant, qui développent une application pendant des heures sans surveillance. Garde-fous, validation humaine et pilotage depuis le téléphone. | Claude Code, Bash, Linux, Docker, sécurité |
-| **[MacroFit](https://github.com/Mohasni/macrofit)** | Suivi nutritionnel pour sportifs et coachs, sur le web et sur mobile : cibles calculées, journal avec scan de code-barres, recettes, semaine de repas, messagerie. Codé, en phase d'essais, pas encore en ligne ; vitrine avec conception, architecture et extraits de code. | Java 21, Spring Boot 4, React 19, React Native, TypeScript, PostgreSQL, Keycloak, Docker, GitHub Actions |
+| **[MacroFit](https://github.com/Mohasni/macrofit)** | Suivi nutritionnel pour sportifs et coachs, sur le web et sur mobile : cibles calculées, journal avec scan de code-barres, recettes, semaine de repas, messagerie. Version finale codée et contrôlée, pas encore en ligne ; vitrine avec conception, architecture et extraits de code. | Java 21, Spring Boot 4, React 19, React Native, TypeScript, PostgreSQL, Keycloak, Docker, GitHub Actions |
 | **[Agence IA multi-agents (v1)](https://github.com/Mohasni/agence-ia-multi-agents)** | La première version : 28 agents IA sur un serveur cloud ARM, configurés en GitOps. L'audit de leur consommation et de leurs erreurs a conduit à la v2. | Python, Bash, Oracle Cloud, n8n, SQLite |
 | **[Émargement](https://github.com/Mohasni/Emargement)** | Émargement numérique pour centres de formation : planning, présences, absences, justificatifs et exports. Projet en équipe du titre CDA, dont j'ai écrit près de la moitié du code ; vitrine avec conception, maquettes, architecture et extraits de code. | Java 17, Spring Boot 4, Spring Security, React 19, PostgreSQL, Keycloak |
 | **[IA et tumeurs du sein](https://github.com/Mohasni/ia-tumeurs-sein)** | Projet d'étude : une IA qui classe des images de microscope et dit « à vérifier » quand elle doute. Testée sur des cas jamais vus ; vitrine avec méthode, résultats et limites. Pas un outil médical. | Python, PyTorch, scikit-learn |
@@ -36,5 +36,5 @@ Concepteur Développeur d'Applications (titre RNCP niveau 6), aujourd'hui en lic
 ### En ce moment
 
 - J'apprends **AWS**, en route vers mes premières certifications cloud
-- Je développe **MacroFit** avec mon agence IA v2, jusqu'à sa mise en ligne
+- Je prépare la mise en ligne de **MacroFit**, développé avec mon agence IA v2
 - J'apprends **TypeScript** sur ce même projet
